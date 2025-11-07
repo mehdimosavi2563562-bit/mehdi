@@ -1,0 +1,6 @@
+
+# Ignore Chrome's IndexedDB and Local Storage files
+AppData/Local/Google/Chrome/User Data/Profile*/IndexedDB/
+AppData/Local/Google/Chrome/User Data/Profile*/Local Storage/
+AppData/Local/Google/Chrome/User Data/Profile*/Local Extension Settings/
+AppData/Local/Google/Chrome/User Data/Profile*/Network/
